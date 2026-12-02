@@ -38,7 +38,7 @@ Vavix Block $Tag - first public release.
 - No data collection, no remote code - all filtering on-device
 - License: GPL-3.0
 "@
-    $payload = @{ tag_name = $Tag; name = "Vavix Block v$Tag"; body = $notes; draft = $false; prerelease = $false } | ConvertTo-Json
+    $payload = @{ tag_name = $Tag; name = "Vavix Block $Tag"; body = $notes; draft = $false; prerelease = $false } | ConvertTo-Json
     $rel = Invoke-RestMethod -Method Post -Uri "https://api.github.com/repos/$Repo/releases" -Headers $headers -ContentType 'application/json; charset=utf-8' -Body ([System.Text.Encoding]::UTF8.GetBytes($payload))
 }
 
