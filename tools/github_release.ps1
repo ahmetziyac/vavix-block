@@ -25,7 +25,7 @@ $rel = $null
 try { $rel = Invoke-RestMethod -Uri "https://api.github.com/repos/$Repo/releases/tags/$Tag" -Headers $headers } catch {}
 if (-not $rel) {
     $notes = @"
-Vavix Block v$Tag - first public release.
+Vavix Block $Tag - first public release.
 
 **Install (unpacked):** download the zip below, unzip it, open ``chrome://extensions``, enable Developer mode, click *Load unpacked*, select the folder.
 
