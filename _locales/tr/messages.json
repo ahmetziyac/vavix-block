@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Reklam, takipçi ve çerez bannerlarını engeller; \"AdBlock Detected\" duvarlarını kaldırır, tespit scriptlerini nötralize eder."
+  },
+  "statusOn": {
+    "message": "Koruma açık"
+  },
+  "statusOff": {
+    "message": "Koruma kapalı"
+  },
+  "thisSite": {
+    "message": "Bu site"
+  },
+  "removedThis": {
+    "message": "Bu sekmede silinen:"
+  },
+  "allSites": {
+    "message": "Tüm sitelerde koruma"
+  },
+  "allSitesNote": {
+    "message": "Ağ kuralları ve gizleme katmanları"
+  },
+  "reload": {
+    "message": "Sayfayı yenile"
+  },
+  "allowedSites": {
+    "message": "İzin verilen siteler"
+  },
+  "reenable": {
+    "message": "Geri aç"
+  },
+  "hint": {
+    "message": "Değişiklikler sayfayı yenileyince tam geçerli olur."
+  },
+  "nocsTitle": {
+    "message": "Bu sayfada eklenti çalışmıyor"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block kartındaki ↻ yenile, sonra sayfayı Ctrl+F5 ile tazele."
+  },
+  "noTab": {
+    "message": "Aktif sekme bulunamadı."
+  },
+  "setupNeeded": {
+    "message": "Kurulum gerekli"
+  }
+}

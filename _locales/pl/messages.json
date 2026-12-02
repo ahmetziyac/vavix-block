@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blokuje reklamy, trackery i banery cookie; usuwa ściany \"AdBlock Detected\", neutralizuje skrypty wykrywające."
+  },
+  "statusOn": {
+    "message": "Ochrona włączona"
+  },
+  "statusOff": {
+    "message": "Ochrona wyłączona"
+  },
+  "thisSite": {
+    "message": "Ta strona"
+  },
+  "removedThis": {
+    "message": "Usunięte w tej karcie:"
+  },
+  "allSites": {
+    "message": "Ochrona na wszystkich stronach"
+  },
+  "allSitesNote": {
+    "message": "Reguły sieci i ukrywanie"
+  },
+  "reload": {
+    "message": "Odśwież stronę"
+  },
+  "allowedSites": {
+    "message": "Dozwolone strony"
+  },
+  "reenable": {
+    "message": "Włącz ponownie"
+  },
+  "hint": {
+    "message": "Zmiany działają w pełni po odświeżeniu strony."
+  },
+  "nocsTitle": {
+    "message": "Rozszerzenie nie działa na tej stronie"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block ↻ odśwież, potem odśwież stronę przez Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Nie znaleziono aktywnej karty."
+  },
+  "setupNeeded": {
+    "message": "Wymagana konfiguracja"
+  }
+}

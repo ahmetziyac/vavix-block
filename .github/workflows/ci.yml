@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: İlk doğrulama (manifest, ruleset, ikon, sözdizimi)
+        run: node tools/validate.js
+      - name: DNR desen testleri
+        run: node tools/test_rules.js
+      - name: Kozmetik eşleme testleri
+        run: node tools/test_cosmetics.js
+      - name: Yükleme testleri (stub chrome)
+        run: node tools/test_content_load.js
+      - name: i18n (30 dil) üretimi + denetimi
+        run: node tools/make_i18n.js
+      # Not: make_release.js (Windows/PowerShell zip) derleme denemesi
+      # yalnızca yerel Windows'ta çalıştırılır; CI'da değil.

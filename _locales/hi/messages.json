@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "विज्ञापन, ट्रैकर और कुकी बैनर अवरुद्ध करता है; \"AdBlock Detected\" दीवारें हटाता है, डिटेक्शन स्क्रिप्ट निष्क्रिय करता है।"
+  },
+  "statusOn": {
+    "message": "सुरक्षा चालू"
+  },
+  "statusOff": {
+    "message": "सुरक्षा बंद"
+  },
+  "thisSite": {
+    "message": "यह साइट"
+  },
+  "removedThis": {
+    "message": "इस टैब में रोका गया:"
+  },
+  "allSites": {
+    "message": "सभी साइटों पर सुरक्षा"
+  },
+  "allSitesNote": {
+    "message": "नेटवर्क नियम और छिपाना"
+  },
+  "reload": {
+    "message": "पेज पुनः लोड करें"
+  },
+  "allowedSites": {
+    "message": "अनुमत साइटें"
+  },
+  "reenable": {
+    "message": "फिर से चालू करें"
+  },
+  "hint": {
+    "message": "पेज पुनः लोड करने पर बदलाव पूरी तरह लागू होते हैं।"
+  },
+  "nocsTitle": {
+    "message": "इस पेज पर एक्सटेंशन नहीं चल रहा"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ पुनः लोड करें, फिर Ctrl+F5 से पेज ताज़ा करें।"
+  },
+  "noTab": {
+    "message": "कोई सक्रिय टैब नहीं मिला।"
+  },
+  "setupNeeded": {
+    "message": "सेटअप आवश्यक"
+  }
+}

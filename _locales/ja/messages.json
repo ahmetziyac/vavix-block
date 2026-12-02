@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "広告、トラッカー、Cookieバナーをブロック。「AdBlock Detected」の壁を取り除き、検出スクリプトを無効化します。"
+  },
+  "statusOn": {
+    "message": "保護オン"
+  },
+  "statusOff": {
+    "message": "保護オフ"
+  },
+  "thisSite": {
+    "message": "このサイト"
+  },
+  "removedThis": {
+    "message": "このタブでブロック:"
+  },
+  "allSites": {
+    "message": "すべてのサイトで保護"
+  },
+  "allSitesNote": {
+    "message": "ネットワークルールと非表示"
+  },
+  "reload": {
+    "message": "ページを再読み込み"
+  },
+  "allowedSites": {
+    "message": "許可したサイト"
+  },
+  "reenable": {
+    "message": "再有効化"
+  },
+  "hint": {
+    "message": "変更はページ再読み込み後に完全に適用されます。"
+  },
+  "nocsTitle": {
+    "message": "このページでは拡張機能が動作していません"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ 更新し、Ctrl+F5 でページを再読み込みしてください。"
+  },
+  "noTab": {
+    "message": "アクティブなタブが見つかりません。"
+  },
+  "setupNeeded": {
+    "message": "設定が必要です"
+  }
+}

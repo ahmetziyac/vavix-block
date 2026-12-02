@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Menyekat iklan, penjejak dan sepanduk kuki; membuang dinding \"AdBlock Detected\", meneutralkan skrip pengesanan."
+  },
+  "statusOn": {
+    "message": "Perlindungan aktif"
+  },
+  "statusOff": {
+    "message": "Perlindungan mati"
+  },
+  "thisSite": {
+    "message": "Laman ini"
+  },
+  "removedThis": {
+    "message": "Disekat dalam tab ini:"
+  },
+  "allSites": {
+    "message": "Perlindungan di semua laman"
+  },
+  "allSitesNote": {
+    "message": "Peraturan rangkaian dan penyembunyian"
+  },
+  "reload": {
+    "message": "Muat semula halaman"
+  },
+  "allowedSites": {
+    "message": "Laman dibenarkan"
+  },
+  "reenable": {
+    "message": "Aktifkan semula"
+  },
+  "hint": {
+    "message": "Perubahan terpakai sepenuhnya selepas halaman dimuat semula."
+  },
+  "nocsTitle": {
+    "message": "Sambungan tidak berfungsi di halaman ini"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ muat semula, kemudian segar halaman dengan Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Tab aktif tidak ditemui."
+  },
+  "setupNeeded": {
+    "message": "Persediaan diperlukan"
+  }
+}

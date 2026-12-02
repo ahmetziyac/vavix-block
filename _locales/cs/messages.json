@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blokuje reklamy, trackery a cookie bannery; odstraňuje zdi \"AdBlock Detected\", neutralizuje detekční skripty."
+  },
+  "statusOn": {
+    "message": "Ochrana zapnuta"
+  },
+  "statusOff": {
+    "message": "Ochrana vypnuta"
+  },
+  "thisSite": {
+    "message": "Tento web"
+  },
+  "removedThis": {
+    "message": "Blokováno v této kartě:"
+  },
+  "allSites": {
+    "message": "Ochrana na všech webech"
+  },
+  "allSitesNote": {
+    "message": "Síťová pravidla a skrývání"
+  },
+  "reload": {
+    "message": "Znovu načíst stránku"
+  },
+  "allowedSites": {
+    "message": "Povolené weby"
+  },
+  "reenable": {
+    "message": "Znovu povolit"
+  },
+  "hint": {
+    "message": "Změny se plně projeví po znovunačtení stránky."
+  },
+  "nocsTitle": {
+    "message": "Rozšíření na této stránce neběží"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ znovu načíst, pak obnovte stránku pomocí Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Aktivní karta nebyla nalezena."
+  },
+  "setupNeeded": {
+    "message": "Vyžaduje nastavení"
+  }
+}

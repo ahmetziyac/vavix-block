@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "বিজ্ঞাপন, ট্র্যাকার ও কুকি ব্যানার ব্লক করে; \"AdBlock Detected\" দেয়াল সরায়, ডিটেকশন স্ক্রিপ্ট নিষ্ক্রিয় করে।"
+  },
+  "statusOn": {
+    "message": "সুরক্ষা চালু"
+  },
+  "statusOff": {
+    "message": "সুরক্ষা বন্ধ"
+  },
+  "thisSite": {
+    "message": "এই সাইট"
+  },
+  "removedThis": {
+    "message": "এই ট্যাবে আটকেছে:"
+  },
+  "allSites": {
+    "message": "সব সাইটে সুরক্ষা"
+  },
+  "allSitesNote": {
+    "message": "নেটওয়ার্ক নিয়ম ও লুকানো"
+  },
+  "reload": {
+    "message": "পৃষ্ঠা পুনরায় লোড করুন"
+  },
+  "allowedSites": {
+    "message": "অনুমোদিত সাইট"
+  },
+  "reenable": {
+    "message": "আবার চালু করুন"
+  },
+  "hint": {
+    "message": "পৃষ্ঠা পুনরায় লোড করলে পরিবর্তন সম্পূর্ণ প্রযোজ্য হয়।"
+  },
+  "nocsTitle": {
+    "message": "এই পৃষ্ঠায় এক্সটেনশন চলছে না"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ পুনরায় লোড করুন, তারপর Ctrl+F5 দিয়ে পৃষ্ঠা রিফ্রেশ করুন।"
+  },
+  "noTab": {
+    "message": "কোনো সক্রিয় ট্যাব পাওয়া যায়নি।"
+  },
+  "setupNeeded": {
+    "message": "সেটআপ প্রয়োজন"
+  }
+}

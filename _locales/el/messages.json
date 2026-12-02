@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Αποκλείει διαφημίσεις, ιχνηλάτες και banner cookie· αφαιρεί τους τοίχους \"AdBlock Detected\", εξουδετερώνει σκριπτ εντοπισμού."
+  },
+  "statusOn": {
+    "message": "Προστασία ενεργή"
+  },
+  "statusOff": {
+    "message": "Προστασία ανενεργή"
+  },
+  "thisSite": {
+    "message": "Αυτός ο ιστότοπος"
+  },
+  "removedThis": {
+    "message": "Αποκλείστηκε σε αυτή την καρτέλα:"
+  },
+  "allSites": {
+    "message": "Προστασία σε όλους τους ιστότοπους"
+  },
+  "allSitesNote": {
+    "message": "Κανόνες δικτύου και απόκρυψη"
+  },
+  "reload": {
+    "message": "Επαναφόρτωση σελίδας"
+  },
+  "allowedSites": {
+    "message": "Επιτρεπόμενοι ιστότοποι"
+  },
+  "reenable": {
+    "message": "Επανενεργοποίηση"
+  },
+  "hint": {
+    "message": "Οι αλλαγές ισχύουν πλήρως μετά την επαναφόρτωση."
+  },
+  "nocsTitle": {
+    "message": "Η επέκταση δεν εκτελείται σε αυτή τη σελίδα"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ επαναφόρτωση, μετά ανανεώστε τη σελίδα με Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Δεν βρέθηκε ενεργή καρτέλα."
+  },
+  "setupNeeded": {
+    "message": "Απαιτείται ρύθμιση"
+  }
+}

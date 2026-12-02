@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blocca pubblicità, tracker e banner cookie; rimuove i muri \"AdBlock Detected\", neutralizza gli script di rilevamento."
+  },
+  "statusOn": {
+    "message": "Protezione attiva"
+  },
+  "statusOff": {
+    "message": "Protezione disattiva"
+  },
+  "thisSite": {
+    "message": "Questo sito"
+  },
+  "removedThis": {
+    "message": "Rimosso in questa scheda:"
+  },
+  "allSites": {
+    "message": "Protezione su tutti i siti"
+  },
+  "allSitesNote": {
+    "message": "Regole di rete e occultamento"
+  },
+  "reload": {
+    "message": "Ricarica la pagina"
+  },
+  "allowedSites": {
+    "message": "Siti consentiti"
+  },
+  "reenable": {
+    "message": "Riattiva"
+  },
+  "hint": {
+    "message": "Le modifiche valgono appieno dopo il ricaricamento."
+  },
+  "nocsTitle": {
+    "message": "L'estensione non funziona su questa pagina"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block ↻ ricarica, poi aggiorna con Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Nessuna scheda attiva trovata."
+  },
+  "setupNeeded": {
+    "message": "Configurazione necessaria"
+  }
+}

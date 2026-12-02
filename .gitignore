@@ -1,0 +1,12 @@
+# Derleme çıktıları
+dist/
+*.zip
+
+# Chrome yükleme kalıntısı
+_metadata/
+
+# Bağımlılıklar / geçici
+node_modules/
+tmp/
+*.log
+Thumbs.db

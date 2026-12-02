@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Chặn quảng cáo, trình theo dõi và biểu ngữ cookie; gỡ tường \"AdBlock Detected\", vô hiệu hóa tập lệnh phát hiện."
+  },
+  "statusOn": {
+    "message": "Bảo vệ đang bật"
+  },
+  "statusOff": {
+    "message": "Bảo vệ đang tắt"
+  },
+  "thisSite": {
+    "message": "Trang này"
+  },
+  "removedThis": {
+    "message": "Đã chặn trong thẻ này:"
+  },
+  "allSites": {
+    "message": "Bảo vệ trên mọi trang"
+  },
+  "allSitesNote": {
+    "message": "Quy tắc mạng và ẩn phần tử"
+  },
+  "reload": {
+    "message": "Tải lại trang"
+  },
+  "allowedSites": {
+    "message": "Trang được phép"
+  },
+  "reenable": {
+    "message": "Bật lại"
+  },
+  "hint": {
+    "message": "Thay đổi có hiệu lực đầy đủ sau khi tải lại trang."
+  },
+  "nocsTitle": {
+    "message": "Tiện ích không chạy trên trang này"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ tải lại, rồi làm mới trang bằng Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Không tìm thấy thẻ đang hoạt động."
+  },
+  "setupNeeded": {
+    "message": "Cần thiết lập"
+  }
+}

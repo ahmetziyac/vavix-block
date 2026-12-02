@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Memblokir iklan, pelacak, dan spanduk cookie; menghapus dinding \"AdBlock Detected\", menetralkan skrip deteksi."
+  },
+  "statusOn": {
+    "message": "Proteksi aktif"
+  },
+  "statusOff": {
+    "message": "Proteksi nonaktif"
+  },
+  "thisSite": {
+    "message": "Situs ini"
+  },
+  "removedThis": {
+    "message": "Diblokir di tab ini:"
+  },
+  "allSites": {
+    "message": "Proteksi di semua situs"
+  },
+  "allSitesNote": {
+    "message": "Aturan jaringan dan penyembunyian"
+  },
+  "reload": {
+    "message": "Muat ulang halaman"
+  },
+  "allowedSites": {
+    "message": "Situs yang diizinkan"
+  },
+  "reenable": {
+    "message": "Aktifkan kembali"
+  },
+  "hint": {
+    "message": "Perubahan berlaku penuh setelah halaman dimuat ulang."
+  },
+  "nocsTitle": {
+    "message": "Ekstensi tidak berjalan di halaman ini"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ muat ulang, lalu segarkan halaman dengan Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Tab aktif tidak ditemukan."
+  },
+  "setupNeeded": {
+    "message": "Penyiapan diperlukan"
+  }
+}

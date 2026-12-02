@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --bg0: #0A0C10;
+    --bg1: #12151C;
+    --bg2: #1A1F2A;
+    --line: #262B35;
+    --ink: #EDEFF4;
+    --dim: #8A93A6;
+    --faint: #59637A;
+    --acc: #F5B83D;
+    --acc-deep: #D98E04;
+    --acc-soft: rgba(245, 184, 61, .16);
+    --e: cubic-bezier(.32, .72, 0, 1);
+    color-scheme: dark;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 376px;
+    background: var(--bg0);
+    color: var(--ink);
+    font: 13px/1.45 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+    padding: 14px 14px 12px;
+    animation: rise .18s var(--e);
+  }
+  @keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+  :focus-visible { outline: 2px solid rgba(245, 184, 61, .55); outline-offset: 2px; border-radius: 8px; }
+
+  /* ---------- başlık: logo madalyon + marka ---------- */
+  header { display: flex; align-items: center; gap: 13px; padding: 2px 2px 12px; }
+  .dial { width: 58px; height: 58px; flex: none; position: relative; }
+  .dial svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; transform: rotate(-90deg); }
+  .dial .track { fill: none; stroke: var(--line); stroke-width: 2.5; }
+  .dial .arc {
+    fill: none; stroke: var(--acc-deep); stroke-width: 2.5; stroke-linecap: round;
+    stroke-dasharray: 169.6; stroke-dashoffset: 169.6;
+    transition: stroke-dashoffset .55s var(--e);
+  }
+  .dial .coin {
+    position: absolute; top: 8px; left: 8px;
+    width: 42px; height: 42px; border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--line), 0 2px 6px rgba(0, 0, 0, .5);
+    transition: box-shadow .45s var(--e);
+  }
+  body.on .dial .arc { stroke-dashoffset: 0; }
+  body.on .dial .coin { box-shadow: 0 0 0 1px rgba(245, 184, 61, .55), 0 0 16px rgba(245, 184, 61, .35), 0 2px 6px rgba(0, 0, 0, .5); }
+  body.on .dial { filter: drop-shadow(0 0 10px rgba(245, 184, 61, .16)); }
+
+  .brand { flex: 1; min-width: 0; }
+  .brand h1 { font-size: 14.5px; font-weight: 650; letter-spacing: .1px; display: flex; align-items: baseline; gap: 7px; }
+  .brand h1 .ver { font-size: 10.5px; font-weight: 500; color: var(--faint); letter-spacing: 0; }
+  .tagline { color: var(--faint); font-size: 10.5px; letter-spacing: .35px; margin-top: 1px; }
+  .status-line { display: flex; align-items: center; gap: 6px; margin-top: 3px; color: var(--dim); font-size: 12px; }
+  .status-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: var(--faint);
+    transition: background .3s var(--e), box-shadow .3s var(--e);
+  }
+  body.on .status-dot { background: var(--acc); box-shadow: 0 0 7px rgba(245, 184, 61, .8); }
+  body.on .status-line { color: var(--ink); }
+
+  /* ---------- kart kabuğu (double-bezel) ---------- */
+  .card {
+    background: linear-gradient(180deg, #141926, var(--bg1));
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .045);
+    padding: 11px 12px;
+  }
+
+  /* ---------- sekme durumu kartı ---------- */
+  .card.site { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .site-info { min-width: 0; }
+  .site-host { font-weight: 600; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-sub { color: var(--dim); font-size: 11.5px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .site-sub b { color: var(--acc); font-weight: 650; }
+  .row-off { opacity: .45; }
+
+  /* ---------- anahtar (switch) ---------- */
+  .sw {
+    position: relative; flex: none;
+    width: 40px; height: 22px; border-radius: 999px;
+    background: var(--bg2);
+    box-shadow: inset 0 0 0 1px var(--line);
+    transition: background .22s var(--e), box-shadow .22s var(--e);
+  }
+  .sw::after {
+    content: "";
+    position: absolute; top: 3px; left: 3px;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: var(--dim);
+    transition: transform .25s var(--e), background .22s var(--e), box-shadow .22s var(--e);
+  }
+  .sw.on { background: var(--acc-soft); box-shadow: inset 0 0 0 1px rgba(245, 184, 61, .55); }
+  .sw.on::after { transform: translateX(18px); background: var(--acc); box-shadow: 0 0 9px rgba(245, 184, 61, .65); }
+  .sw:active::after { transform: scale(.88) translateX(var(--kx, 0)); }
+  .sw.on:active::after { --kx: 18px; }
+
+  /* ---------- ana koruma satırı ---------- */
+  .master {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 12px; margin-top: 9px;
+    background: linear-gradient(180deg, #141926, var(--bg1));
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .045);
+    transition: background .2s var(--e);
+  }
+  .master:hover { background: var(--bg2); }
+  .master .lbl { font-size: 12.5px; font-weight: 600; }
+  .master .note { color: var(--faint); font-size: 11px; margin-top: 1px; font-weight: 400; }
+
+  /* ---------- aksiyon: yenile ---------- */
+  .action {
+    display: flex; align-items: center; gap: 9px;
+    width: 100%; margin-top: 9px; padding: 9px 6px 9px 12px;
+    border-radius: 13px;
+    background: linear-gradient(180deg, #141926, var(--bg1));
+    border: 1px solid var(--line);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .045);
+    transition: background .2s var(--e), transform .15s var(--e);
+  }
+  .action:hover { background: var(--bg2); }
+  .action:active { transform: scale(.985); }
+  .action .ic {
+    width: 26px; height: 26px; border-radius: 50%; flex: none;
+    background: var(--bg2);
+    box-shadow: inset 0 0 0 1px var(--line);
+    display: grid; place-items: center;
+    transition: transform .3s var(--e), box-shadow .25s var(--e);
+  }
+  .action:hover .ic { transform: rotate(140deg); box-shadow: inset 0 0 0 1px rgba(245, 184, 61, .4); }
+  .action svg { width: 13px; height: 13px; stroke: var(--dim); stroke-width: 1.6; fill: none; }
+  .action:hover svg { stroke: var(--ink); }
+  .action span { font-size: 12.5px; font-weight: 550; }
+
+  /* ---------- izin verilen siteler ---------- */
+  .managed { margin-top: 9px; }
+  .managed-head { display: flex; align-items: center; gap: 6px; padding: 0 2px 6px; color: var(--dim); font-size: 11.5px; }
+  .managed-head .n { font-variant-numeric: tabular-nums; color: var(--faint); }
+  .mrow {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 8px 12px; margin-top: 4px;
+    background: var(--bg1);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+  }
+  .mname { color: var(--dim); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mre {
+    flex: none; font-size: 11px; font-weight: 600; color: var(--dim);
+    padding: 4px 10px; border-radius: 999px;
+    background: var(--bg2); box-shadow: inset 0 0 0 1px var(--line);
+    transition: color .2s var(--e), box-shadow .2s var(--e);
+  }
+  .mre:hover { color: var(--ink); box-shadow: inset 0 0 0 1px rgba(245, 184, 61, .45); }
+
+  /* ---------- içerik scripti yok durumu ---------- */
+  .nocs-card { display: none; margin-top: 9px; border-color: rgba(245, 184, 61, .35); }
+  body.nocs .card.site { display: none; }
+  body.nocs .nocs-card { display: block; }
+  .nocs-card .t { font-size: 12.5px; font-weight: 600; }
+  .nocs-card .d { color: var(--dim); font-size: 11.5px; margin-top: 3px; }
+
+  /* ---------- dipnot ---------- */
+  footer { margin-top: 10px; padding: 0 3px 0; color: var(--faint); font-size: 10.5px; display: flex; justify-content: space-between; gap: 8px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body class="on">
+  <header>
+    <div class="dial" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <circle class="track" cx="32" cy="32" r="27"></circle>
+        <circle class="arc" cx="32" cy="32" r="27"></circle>
+      </svg>
+      <img class="coin" src="icons/logo256.png" alt="">
+    </div>
+    <div class="brand">
+      <h1>Vavix Block <span class="ver" id="ver"></span></h1>
+      <div class="tagline">Anti Anti-AdBlock</div>
+      <div class="status-line"><span class="status-dot"></span><span id="statusWord">Koruma açık</span></div>
+    </div>
+  </header>
+
+  <div class="card site" id="siteRow">
+    <div class="site-info">
+      <div class="site-host" id="hostLabel">Bu site</div>
+      <div class="site-sub"><span id="removedLabel">Bu sekmede silinen:</span> <b id="countNum">0</b></div>
+    </div>
+    <button class="sw on" id="site" type="button" role="switch" aria-checked="true" aria-label="Korumayı bu sitede aç veya kapat"></button>
+  </div>
+
+  <div class="card nocs-card" id="nocsCard">
+    <div class="t" id="nocsTitleLabel">Bu sayfada eklenti çalışmıyor</div>
+    <div class="d" id="nocsDescLabel">chrome://extensions → Vavix Block kartındaki ↻ yenile, sonra sayfayı Ctrl+F5 ile tazele.</div>
+  </div>
+
+  <div class="master">
+    <div>
+      <div class="lbl" id="allSitesLabel">Tüm sitelerde koruma</div>
+      <div class="note" id="allSitesNoteLabel">Ağ kuralları ve gizleme katmanları</div>
+    </div>
+    <button class="sw on" id="global" type="button" role="switch" aria-checked="true" aria-label="Tüm sitelerde korumayı aç veya kapat"></button>
+  </div>
+
+  <button class="action" id="reload" type="button">
+    <span class="ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/></svg>
+    </span>
+    <span id="reloadLabel">Sayfayı yenile</span>
+  </button>
+
+  <div class="managed" id="managedSec" hidden>
+    <div class="managed-head"><span id="allowedLabel">İzin verilen siteler</span> <span class="n" id="managedCount">0</span></div>
+    <div id="managedList"></div>
+  </div>
+
+  <footer>
+    <span id="hintLine">Değişiklikler sayfayı yenileyince tam geçerli olur.</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

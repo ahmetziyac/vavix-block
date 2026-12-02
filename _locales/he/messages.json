@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "חוסם מודעות, עוקבים ובאנרים של עוגיות; מסיר חומות \"AdBlock Detected\" ומנטרל סקריפטים לזיהוי."
+  },
+  "statusOn": {
+    "message": "ההגנה פעילה"
+  },
+  "statusOff": {
+    "message": "ההגנה כבויה"
+  },
+  "thisSite": {
+    "message": "אתר זה"
+  },
+  "removedThis": {
+    "message": "נחסם בלשונית זו:"
+  },
+  "allSites": {
+    "message": "הגנה בכל האתרים"
+  },
+  "allSitesNote": {
+    "message": "כללי רשת והסתרה"
+  },
+  "reload": {
+    "message": "רענון הדף"
+  },
+  "allowedSites": {
+    "message": "אתרים מותרים"
+  },
+  "reenable": {
+    "message": "הפעלה מחדש"
+  },
+  "hint": {
+    "message": "השינויים חלים במלואם לאחר רענון הדף."
+  },
+  "nocsTitle": {
+    "message": "ההרחבה לא פועלת בדף זה"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ רענון, ואז רעננו את הדף ב-Ctrl+F5."
+  },
+  "noTab": {
+    "message": "לא נמצאה לשונית פעילה."
+  },
+  "setupNeeded": {
+    "message": "נדרשת הגדרה"
+  }
+}

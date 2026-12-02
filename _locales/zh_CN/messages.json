@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "拦截广告、跟踪器和 Cookie 横幅；移除\"AdBlock Detected\"拦截墙，停用检测脚本。"
+  },
+  "statusOn": {
+    "message": "保护已开启"
+  },
+  "statusOff": {
+    "message": "保护已关闭"
+  },
+  "thisSite": {
+    "message": "此站点"
+  },
+  "removedThis": {
+    "message": "在此标签页中拦截："
+  },
+  "allSites": {
+    "message": "在所有站点保护"
+  },
+  "allSitesNote": {
+    "message": "网络规则与元素隐藏"
+  },
+  "reload": {
+    "message": "刷新页面"
+  },
+  "allowedSites": {
+    "message": "已允许的站点"
+  },
+  "reenable": {
+    "message": "重新启用"
+  },
+  "hint": {
+    "message": "刷新页面后更改才会完全生效。"
+  },
+  "nocsTitle": {
+    "message": "扩展程序未在此页面运行"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ 重新加载，然后按 Ctrl+F5 刷新页面。"
+  },
+  "noTab": {
+    "message": "未找到活动标签页。"
+  },
+  "setupNeeded": {
+    "message": "需要设置"
+  }
+}

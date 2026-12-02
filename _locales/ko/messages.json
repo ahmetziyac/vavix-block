@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "광고, 추적기, 쿠키 배너를 차단합니다. \"AdBlock Detected\" 배너를 제거하고 탐지 스크립트를 무력화합니다."
+  },
+  "statusOn": {
+    "message": "보호 켜짐"
+  },
+  "statusOff": {
+    "message": "보호 꺼짐"
+  },
+  "thisSite": {
+    "message": "이 사이트"
+  },
+  "removedThis": {
+    "message": "이 탭에서 차단:"
+  },
+  "allSites": {
+    "message": "모든 사이트에서 보호"
+  },
+  "allSitesNote": {
+    "message": "네트워크 규칙 및 숨김"
+  },
+  "reload": {
+    "message": "페이지 새로고침"
+  },
+  "allowedSites": {
+    "message": "허용한 사이트"
+  },
+  "reenable": {
+    "message": "다시 켜기"
+  },
+  "hint": {
+    "message": "페이지를 새로고침하면 변경 사항이 완전히 적용됩니다."
+  },
+  "nocsTitle": {
+    "message": "이 페이지에서 확장 프로그램이 작동하지 않습니다"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ 새로고침 후 Ctrl+F5로 페이지를 새로고침하세요."
+  },
+  "noTab": {
+    "message": "활성 탭을 찾을 수 없습니다."
+  },
+  "setupNeeded": {
+    "message": "설정 필요"
+  }
+}

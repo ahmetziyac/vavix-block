@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blockerar annonser, spårare och cookie-banners; tar bort \"AdBlock Detected\"-väggar, neutraliserar detekteringsskript."
+  },
+  "statusOn": {
+    "message": "Skydd på"
+  },
+  "statusOff": {
+    "message": "Skydd av"
+  },
+  "thisSite": {
+    "message": "Denna sida"
+  },
+  "removedThis": {
+    "message": "Blockerat i denna flik:"
+  },
+  "allSites": {
+    "message": "Skydd på alla sajter"
+  },
+  "allSitesNote": {
+    "message": "Nätverksregler och döljande"
+  },
+  "reload": {
+    "message": "Ladda om sidan"
+  },
+  "allowedSites": {
+    "message": "Tillåtna sajter"
+  },
+  "reenable": {
+    "message": "Aktivera igen"
+  },
+  "hint": {
+    "message": "Ändringar gäller fullt ut efter sidladdning."
+  },
+  "nocsTitle": {
+    "message": "Tillägget körs inte på denna sida"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ ladda om, uppdatera sedan sidan med Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Ingen aktiv flik hittades."
+  },
+  "setupNeeded": {
+    "message": "Konfiguration krävs"
+  }
+}

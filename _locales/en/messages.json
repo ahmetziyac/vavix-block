@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blocks ads, trackers and cookie banners; removes \"AdBlock Detected\" walls, neutralizes detection scripts."
+  },
+  "statusOn": {
+    "message": "Protection on"
+  },
+  "statusOff": {
+    "message": "Protection off"
+  },
+  "thisSite": {
+    "message": "This site"
+  },
+  "removedThis": {
+    "message": "Blocked in this tab:"
+  },
+  "allSites": {
+    "message": "Protection on all sites"
+  },
+  "allSitesNote": {
+    "message": "Network rules and hiding layers"
+  },
+  "reload": {
+    "message": "Reload page"
+  },
+  "allowedSites": {
+    "message": "Allowed sites"
+  },
+  "reenable": {
+    "message": "Re-enable"
+  },
+  "hint": {
+    "message": "Changes fully apply after a page reload."
+  },
+  "nocsTitle": {
+    "message": "Extension isn't running on this page"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block ↻ reload, then refresh the page with Ctrl+F5."
+  },
+  "noTab": {
+    "message": "No active tab found."
+  },
+  "setupNeeded": {
+    "message": "Setup required"
+  }
+}

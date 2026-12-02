@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "บล็อกโฆษณา ตัวติดตาม และแบนเนอร์คุกกี้ ลบกำแพง \"AdBlock Detected\" และเพิกถอนสคริปต์ตรวจจับ"
+  },
+  "statusOn": {
+    "message": "การป้องกันเปิดอยู่"
+  },
+  "statusOff": {
+    "message": "การป้องกันปิดอยู่"
+  },
+  "thisSite": {
+    "message": "ไซต์นี้"
+  },
+  "removedThis": {
+    "message": "ถูกบล็อกในแท็บนี้:"
+  },
+  "allSites": {
+    "message": "ป้องกันทุกไซต์"
+  },
+  "allSitesNote": {
+    "message": "กฎเครือข่ายและการซ่อน"
+  },
+  "reload": {
+    "message": "โหลดหน้าเว็บใหม่"
+  },
+  "allowedSites": {
+    "message": "ไซต์ที่อนุญาต"
+  },
+  "reenable": {
+    "message": "เปิดใช้อีกครั้ง"
+  },
+  "hint": {
+    "message": "การเปลี่ยนแปลงมีผลเต็มที่หลังโหลดหน้าเว็บใหม่"
+  },
+  "nocsTitle": {
+    "message": "ส่วนขยายไม่ทำงานในหน้านี้"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ โหลดใหม่ แล้วกด Ctrl+F5 เพื่อรีเฟรชหน้า"
+  },
+  "noTab": {
+    "message": "ไม่พบแท็บที่ใช้งานอยู่"
+  },
+  "setupNeeded": {
+    "message": "ต้องตั้งค่า"
+  }
+}

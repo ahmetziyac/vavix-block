@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "يحجب الإعلانات والمتتبعات ولافتات ملفات تعريف الارتباط؛ يزيل جدران \"AdBlock Detected\" ويعطّل سكربتات الكشف."
+  },
+  "statusOn": {
+    "message": "الحماية مُفعّلة"
+  },
+  "statusOff": {
+    "message": "الحماية موقوفة"
+  },
+  "thisSite": {
+    "message": "هذا الموقع"
+  },
+  "removedThis": {
+    "message": "المحجوب في هذه علامة التبويب:"
+  },
+  "allSites": {
+    "message": "الحماية على جميع المواقع"
+  },
+  "allSitesNote": {
+    "message": "قواعد الشبكة والإخفاء"
+  },
+  "reload": {
+    "message": "إعادة تحميل الصفحة"
+  },
+  "allowedSites": {
+    "message": "المواقع المسموحة"
+  },
+  "reenable": {
+    "message": "إعادة التفعيل"
+  },
+  "hint": {
+    "message": "تُطبَّق التغييرات بالكامل بعد إعادة تحميل الصفحة."
+  },
+  "nocsTitle": {
+    "message": "الإضافة لا تعمل على هذه الصفحة"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ أعد التحميل، ثم حدّث الصفحة بـ Ctrl+F5."
+  },
+  "noTab": {
+    "message": "لم يتم العثور على علامة تبويب نشطة."
+  },
+  "setupNeeded": {
+    "message": "الإعداد مطلوب"
+  }
+}

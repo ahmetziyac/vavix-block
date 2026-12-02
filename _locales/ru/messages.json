@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Блокирует рекламу, трекеры и cookie-баннеры; убирает заграждения «AdBlock Detected», обезвреживает скрипты детекта."
+  },
+  "statusOn": {
+    "message": "Защита включена"
+  },
+  "statusOff": {
+    "message": "Защита выключена"
+  },
+  "thisSite": {
+    "message": "Этот сайт"
+  },
+  "removedThis": {
+    "message": "Удалено в этой вкладке:"
+  },
+  "allSites": {
+    "message": "Защита на всех сайтах"
+  },
+  "allSitesNote": {
+    "message": "Сетевые правила и скрытие"
+  },
+  "reload": {
+    "message": "Обновить страницу"
+  },
+  "allowedSites": {
+    "message": "Разрешённые сайты"
+  },
+  "reenable": {
+    "message": "Включить снова"
+  },
+  "hint": {
+    "message": "Изменения полностью применятся после обновления страницы."
+  },
+  "nocsTitle": {
+    "message": "Расширение не работает на этой странице"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block ↻ обновить, затем обновите страницу по Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Активная вкладка не найдена."
+  },
+  "setupNeeded": {
+    "message": "Требуется настройка"
+  }
+}

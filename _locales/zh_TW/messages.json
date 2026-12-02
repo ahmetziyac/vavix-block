@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "封鎖廣告、追蹤器與 Cookie 橫幅；移除「AdBlock Detected」封鎖牆，停用偵測指令碼。"
+  },
+  "statusOn": {
+    "message": "保護已開啟"
+  },
+  "statusOff": {
+    "message": "保護已關閉"
+  },
+  "thisSite": {
+    "message": "此網站"
+  },
+  "removedThis": {
+    "message": "在此分頁中封鎖："
+  },
+  "allSites": {
+    "message": "在所有網站保護"
+  },
+  "allSitesNote": {
+    "message": "網路規則與元素隱藏"
+  },
+  "reload": {
+    "message": "重新載入頁面"
+  },
+  "allowedSites": {
+    "message": "已允許的網站"
+  },
+  "reenable": {
+    "message": "重新啟用"
+  },
+  "hint": {
+    "message": "重新載入頁面後變更才會完全生效。"
+  },
+  "nocsTitle": {
+    "message": "擴充功能未在此頁面運作"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ 重新載入，然後按 Ctrl+F5 重新整理頁面。"
+  },
+  "noTab": {
+    "message": "找不到作用中的分頁。"
+  },
+  "setupNeeded": {
+    "message": "需要設定"
+  }
+}

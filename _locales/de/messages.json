@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blockiert Werbung, Tracker und Cookie-Banner; entfernt \"AdBlock Detected\"-Sperren, neutralisiert Erkennungsskripte."
+  },
+  "statusOn": {
+    "message": "Schutz aktiv"
+  },
+  "statusOff": {
+    "message": "Schutz aus"
+  },
+  "thisSite": {
+    "message": "Diese Seite"
+  },
+  "removedThis": {
+    "message": "In diesem Tab entfernt:"
+  },
+  "allSites": {
+    "message": "Schutz auf allen Seiten"
+  },
+  "allSitesNote": {
+    "message": "Netzwerkregeln und Ausblendung"
+  },
+  "reload": {
+    "message": "Seite neu laden"
+  },
+  "allowedSites": {
+    "message": "Erlaubte Seiten"
+  },
+  "reenable": {
+    "message": "Wieder aktivieren"
+  },
+  "hint": {
+    "message": "Änderungen greifen nach dem Neuladen der Seite vollständig."
+  },
+  "nocsTitle": {
+    "message": "Erweiterung läuft auf dieser Seite nicht"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block ↻ neu laden, dann Seite mit Strg+F5 aktualisieren."
+  },
+  "noTab": {
+    "message": "Kein aktiver Tab gefunden."
+  },
+  "setupNeeded": {
+    "message": "Einrichtung erforderlich"
+  }
+}

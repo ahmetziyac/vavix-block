@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "تبلیغات، ردیاب‌ها و بنرهای کوکی را مسدود می‌کند؛ دیوارهای \"AdBlock Detected\" را حذف و اسکریپت‌های تشخیص را خنثی می‌کند."
+  },
+  "statusOn": {
+    "message": "محافظت روشن است"
+  },
+  "statusOff": {
+    "message": "محافظت خاموش است"
+  },
+  "thisSite": {
+    "message": "این سایت"
+  },
+  "removedThis": {
+    "message": "مسدودشده در این زبانه:"
+  },
+  "allSites": {
+    "message": "محافظت در همه سایت‌ها"
+  },
+  "allSitesNote": {
+    "message": "قواعد شبکه و مخفی‌سازی"
+  },
+  "reload": {
+    "message": "بارگذاری دوباره صفحه"
+  },
+  "allowedSites": {
+    "message": "سایت‌های مجاز"
+  },
+  "reenable": {
+    "message": "فعال‌سازی دوباره"
+  },
+  "hint": {
+    "message": "تغییرات پس از بارگذاری دوباره صفحه کاملاً اعمال می‌شوند."
+  },
+  "nocsTitle": {
+    "message": "افزونه در این صفحه کار نمی‌کند"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ بازخوانی، سپس صفحه را با Ctrl+F5 تازه کنید."
+  },
+  "noTab": {
+    "message": "زبانه فعالی پیدا نشد."
+  },
+  "setupNeeded": {
+    "message": "نیاز به راه‌اندازی"
+  }
+}

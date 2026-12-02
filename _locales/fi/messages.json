@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Estää mainokset, seuraimet ja evästebannerit; poistaa \"AdBlock Detected\"-seinät, neutraloi tunnistusskriptit."
+  },
+  "statusOn": {
+    "message": "Suojaus päällä"
+  },
+  "statusOff": {
+    "message": "Suojaus pois"
+  },
+  "thisSite": {
+    "message": "Tämä sivusto"
+  },
+  "removedThis": {
+    "message": "Estetty tässä välilehdessä:"
+  },
+  "allSites": {
+    "message": "Suojaus kaikilla sivustoilla"
+  },
+  "allSitesNote": {
+    "message": "Verkkosäännöt ja piilotus"
+  },
+  "reload": {
+    "message": "Lataa sivu uudelleen"
+  },
+  "allowedSites": {
+    "message": "Sallitut sivustot"
+  },
+  "reenable": {
+    "message": "Ota uudelleen käyttöön"
+  },
+  "hint": {
+    "message": "Muutokset tulevat voimaan sivun lataamisen jälkeen."
+  },
+  "nocsTitle": {
+    "message": "Laajennus ei toimi tällä sivulla"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ lataa uudelleen ja päivitä sivu Ctrl+F5:llä."
+  },
+  "noTab": {
+    "message": "Aktiivista välilehteä ei löytynyt."
+  },
+  "setupNeeded": {
+    "message": "Määritys vaaditaan"
+  }
+}

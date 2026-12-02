@@ -1,0 +1,74 @@
+{
+  "manifest_version": 3,
+  "name": "Vavix Block",
+  "version": "1.0.1",
+  "default_locale": "en",
+  "description": "__MSG_extDescription__",
+  "minimum_chrome_version": "118",
+  "permissions": ["declarativeNetRequest", "storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "aab_static", "enabled": true, "path": "rules.json" },
+      { "id": "easylist", "enabled": true, "path": "lists/easylist.json" },
+      { "id": "easyprivacy", "enabled": true, "path": "lists/easyprivacy.json" },
+      { "id": "annoyances_cookies", "enabled": true, "path": "lists/annoyances_cookies.json" },
+      { "id": "annoyances_overlays", "enabled": true, "path": "lists/annoyances_overlays.json" },
+      { "id": "ublock_filters", "enabled": true, "path": "lists/ublock_filters.json" },
+      { "id": "tur", "enabled": true, "path": "lists/tur.json" },
+      { "id": "pgl", "enabled": true, "path": "lists/pgl.json" },
+      { "id": "ublock_badware", "enabled": true, "path": "lists/ublock_badware.json" },
+      { "id": "urlhaus", "enabled": true, "path": "lists/urlhaus.json" },
+      { "id": "annoyances_social", "enabled": true, "path": "lists/annoyances_social.json" },
+      { "id": "annoyances_notifications", "enabled": true, "path": "lists/annoyances_notifications.json" },
+      { "id": "annoyances_others", "enabled": true, "path": "lists/annoyances_others.json" },
+      { "id": "annoyances_widgets", "enabled": true, "path": "lists/annoyances_widgets.json" },
+      { "id": "adguard_spyware_url", "enabled": true, "path": "lists/adguard_spyware_url.json" }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true,
+      "match_about_blank": true
+    },
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "neutered.js",
+        "blank.html",
+        "1x1.png",
+        "web_accessible_resources/*"
+      ],
+      "matches": ["http://*/*", "https://*/*"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Vavix Block",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

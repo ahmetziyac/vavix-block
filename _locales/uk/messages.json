@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Блокує рекламу, трекери та cookie-банери; прибирає стіни «AdBlock Detected», нейтралізує скрипти виявлення."
+  },
+  "statusOn": {
+    "message": "Захист увімкнено"
+  },
+  "statusOff": {
+    "message": "Захист вимкнено"
+  },
+  "thisSite": {
+    "message": "Цей сайт"
+  },
+  "removedThis": {
+    "message": "Прибрано в цій вкладці:"
+  },
+  "allSites": {
+    "message": "Захист на всіх сайтах"
+  },
+  "allSitesNote": {
+    "message": "Мережеві правила і приховування"
+  },
+  "reload": {
+    "message": "Оновити сторінку"
+  },
+  "allowedSites": {
+    "message": "Дозволені сайти"
+  },
+  "reenable": {
+    "message": "Увімкнути знову"
+  },
+  "hint": {
+    "message": "Зміни повністю застосуються після оновлення сторінки."
+  },
+  "nocsTitle": {
+    "message": "Розширення не працює на цій сторінці"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block ↻ оновити, потім оновіть сторінку через Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Активну вкладку не знайдено."
+  },
+  "setupNeeded": {
+    "message": "Потрібне налаштування"
+  }
+}

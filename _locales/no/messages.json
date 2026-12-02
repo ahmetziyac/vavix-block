@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blokkerer annonser, sporere og cookie-bannere; fjerner \"AdBlock Detected\"-vegger, nøytraliserer deteksjonsskript."
+  },
+  "statusOn": {
+    "message": "Beskyttelse på"
+  },
+  "statusOff": {
+    "message": "Beskyttelse av"
+  },
+  "thisSite": {
+    "message": "Dette nettstedet"
+  },
+  "removedThis": {
+    "message": "Blokkert i denne fanen:"
+  },
+  "allSites": {
+    "message": "Beskyttelse på alle nettsteder"
+  },
+  "allSitesNote": {
+    "message": "Nettverksregler og skjuling"
+  },
+  "reload": {
+    "message": "Last inn siden på nytt"
+  },
+  "allowedSites": {
+    "message": "Tillatte nettsteder"
+  },
+  "reenable": {
+    "message": "Aktiver igjen"
+  },
+  "hint": {
+    "message": "Endringer trer fullt i kraft etter sidelasting."
+  },
+  "nocsTitle": {
+    "message": "Utvidelsen kjører ikke på denne siden"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions ← Vavix Block ↻ last inn på nytt, og oppdater siden med Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Ingen aktiv fane funnet."
+  },
+  "setupNeeded": {
+    "message": "Oppsett kreves"
+  }
+}

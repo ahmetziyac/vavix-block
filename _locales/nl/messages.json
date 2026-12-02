@@ -1,0 +1,47 @@
+{
+  "extDescription": {
+    "message": "Blokkeert advertenties, trackers en cookiebanners; verwijdert \"AdBlock Detected\"-muren, neutraliseert detectiescripts."
+  },
+  "statusOn": {
+    "message": "Bescherming aan"
+  },
+  "statusOff": {
+    "message": "Bescherming uit"
+  },
+  "thisSite": {
+    "message": "Deze site"
+  },
+  "removedThis": {
+    "message": "Geblokkeerd in dit tabblad:"
+  },
+  "allSites": {
+    "message": "Bescherming op alle sites"
+  },
+  "allSitesNote": {
+    "message": "Netwerkregels en verbergen"
+  },
+  "reload": {
+    "message": "Pagina herladen"
+  },
+  "allowedSites": {
+    "message": "Toegestane sites"
+  },
+  "reenable": {
+    "message": "Opnieuw inschakelen"
+  },
+  "hint": {
+    "message": "Wijzigingen zijn volledig actief na herladen."
+  },
+  "nocsTitle": {
+    "message": "Extensie werkt niet op deze pagina"
+  },
+  "nocsDesc": {
+    "message": "chrome://extensions → Vavix Block ↻ herladen, ververs daarna met Ctrl+F5."
+  },
+  "noTab": {
+    "message": "Geen actief tabblad gevonden."
+  },
+  "setupNeeded": {
+    "message": "Installatie vereist"
+  }
+}
