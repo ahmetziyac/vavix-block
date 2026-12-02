@@ -1,9 +1,11 @@
-/* AAB Shield — service worker
-   - Rozet sayacı ve sekme temizliği
-   - Popup anahtarları -> ağ kuralları (site bazlı "allow" + global ruleset aç/kapat)
-   - Kozmetik (element gizleme) motoru: uBOL generic + specific CSS'lerini
-     chrome.scripting.insertCSS ile sayfaya uygular (USER origin: site stillerini
-     ezer; yem element CSS'i en sona eklenir ki tespit yemleri görünür kalsın) */
+/* Vavix Block — service worker
+   - Badge counter and per-tab cleanup
+   - Popup switches -> network rules (per-site "allow" + global ruleset toggle)
+   - Stale-heal: reverts leftover hides from older versions in all open tabs
+     on browser start / extension update (fixes long-lived SPAs like Gmail)
+   - Cosmetic (element-hiding) engine: applies uBOL generic + specific CSS via
+     chrome.scripting.insertCSS (USER origin: overrides site styles; bait
+     element CSS is appended last so detection baits stay visible) */
 const counts = new Map();
 const ALLOW_BASE_ID = 900000;
 const RULESET_IDS = ['aab_static', 'easylist', 'easyprivacy', 'annoyances_cookies',

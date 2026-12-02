@@ -1,10 +1,10 @@
-/* AAB Shield — ISOLATED world içerik scripti
-   Ne yapar:
-   - "AdBlock Detected" / "Reklam Engelleyici Tespit Edildi" gibi uyarı katmanlarını
-     DOM'dan siler, arkadaki boş backdrop'ları kaldırır, kaydırmayı geri açar.
-   - Tespit yem elementlerini (bait div) görünür tutar (1px) ki "yem gizlenmiş"
-     kontrolü yanıltmasın.
-   - MutationObserver ile yeniden eklenen pop-upları da siler. */
+/* Vavix Block — ISOLATED world content script
+   What it does:
+   - Removes "AdBlock Detected" warning overlays from the DOM, clears the
+     empty backdrops behind them and re-enables page scrolling.
+   - Keeps detection bait elements visible (1px) so "the bait was hidden"
+     checks are fooled.
+   - Re-removes popups added later via a MutationObserver. */
 (() => {
   'use strict';
   const AAB_FLAG = Symbol('aabContent');

@@ -1,9 +1,8 @@
-/* AAB Shield — nötr kaynak: reklam/tespit scriptleri buraya yönlendirilir.
-   Yüklenmiş gibi görünür ama hiçbir reklam yüklemez, hiçbir tespit yapmaz.
-   Site kodu bu kütüphanelerin varlığını varsayıp metot çağırabileceği için
-   her çağrıya güvenle yanıt veren "evrensel sap" (stub) nesneleri kullanılır —
-   eksik metot hatası (TypeError) site JS'ini öldürmez, oynatıcı çalışmaya
-   devam eder. */
+/* Vavix Block — neutral resource: ad/detection scripts are redirected here.
+   Looks loaded but serves no ads and performs no detection.
+   Site code may assume these libraries exist and call their methods, so a
+   "universal stub" object answers every call safely — a missing-method
+   TypeError never kills the site's JS; the player keeps working. */
 (function () {
   try { window.canRunAds = true; } catch (e) {}
   try {

@@ -184,45 +184,45 @@
     <div class="brand">
       <h1>Vavix Block <span class="ver" id="ver"></span></h1>
       <div class="tagline">Anti Anti-AdBlock</div>
-      <div class="status-line"><span class="status-dot"></span><span id="statusWord">Koruma açık</span></div>
+      <div class="status-line"><span class="status-dot"></span><span id="statusWord">Protection on</span></div>
     </div>
   </header>
 
   <div class="card site" id="siteRow">
     <div class="site-info">
-      <div class="site-host" id="hostLabel">Bu site</div>
-      <div class="site-sub"><span id="removedLabel">Bu sekmede silinen:</span> <b id="countNum">0</b></div>
+      <div class="site-host" id="hostLabel">This site</div>
+      <div class="site-sub"><span id="removedLabel">Blocked in this tab:</span> <b id="countNum">0</b></div>
     </div>
-    <button class="sw on" id="site" type="button" role="switch" aria-checked="true" aria-label="Korumayı bu sitede aç veya kapat"></button>
+    <button class="sw on" id="site" type="button" role="switch" aria-checked="true" aria-label="Enable or disable protection for this site"></button>
   </div>
 
   <div class="card nocs-card" id="nocsCard">
-    <div class="t" id="nocsTitleLabel">Bu sayfada eklenti çalışmıyor</div>
-    <div class="d" id="nocsDescLabel">chrome://extensions → Vavix Block kartındaki ↻ yenile, sonra sayfayı Ctrl+F5 ile tazele.</div>
+    <div class="t" id="nocsTitleLabel">Extension isn't running on this page</div>
+    <div class="d" id="nocsDescLabel">chrome://extensions → Vavix Block ↻ reload, then refresh the page with Ctrl+F5.</div>
   </div>
 
   <div class="master">
     <div>
-      <div class="lbl" id="allSitesLabel">Tüm sitelerde koruma</div>
-      <div class="note" id="allSitesNoteLabel">Ağ kuralları ve gizleme katmanları</div>
+      <div class="lbl" id="allSitesLabel">Protection on all sites</div>
+      <div class="note" id="allSitesNoteLabel">Network rules and hiding layers</div>
     </div>
-    <button class="sw on" id="global" type="button" role="switch" aria-checked="true" aria-label="Tüm sitelerde korumayı aç veya kapat"></button>
+    <button class="sw on" id="global" type="button" role="switch" aria-checked="true" aria-label="Enable or disable protection on all sites"></button>
   </div>
 
   <button class="action" id="reload" type="button">
     <span class="ic" aria-hidden="true">
       <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/></svg>
     </span>
-    <span id="reloadLabel">Sayfayı yenile</span>
+    <span id="reloadLabel">Reload page</span>
   </button>
 
   <div class="managed" id="managedSec" hidden>
-    <div class="managed-head"><span id="allowedLabel">İzin verilen siteler</span> <span class="n" id="managedCount">0</span></div>
+    <div class="managed-head"><span id="allowedLabel">Allowed sites</span> <span class="n" id="managedCount">0</span></div>
     <div id="managedList"></div>
   </div>
 
   <footer>
-    <span id="hintLine">Değişiklikler sayfayı yenileyince tam geçerli olur.</span>
+    <span id="hintLine">Changes fully apply after a page reload.</span>
   </footer>
 
   <script src="popup.js"></script>

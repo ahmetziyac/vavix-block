@@ -1,7 +1,7 @@
-/* Vavix Block — popup mantığı v2
-   Logo madalyonu, sekme sayacı, site anahtarı, izin verilen siteler yönetimi.
-   30 dil: chrome.i18n (fallback: HTML'deki Türkçe metinler).
-   Protokol: background/content ile aynı (aab_state + aab:status). */
+/* Vavix Block — popup logic v2
+   Logo medallion, per-tab counter, site switch, allowed-sites management.
+   30 languages via chrome.i18n (fallbacks: the English strings in popup.html).
+   Protocol: same as background/content (aab_state + aab:status). */
 (() => {
   'use strict';
   const $ = (id) => document.getElementById(id);
@@ -40,7 +40,7 @@
 
   function statusText(on) {
     const t = on ? msg('statusOn') : msg('statusOff');
-    return t || (on ? 'Koruma açık' : 'Koruma kapalı');
+    return t || (on ? 'Protection on' : 'Protection off');
   }
 
   try {
@@ -73,7 +73,7 @@
     $('managedCount').textContent = String(hosts.length);
     const wrap = $('managedList');
     wrap.textContent = '';
-    const reenableText = msg('reenable') || 'Geri aç';
+    const reenableText = msg('reenable') || 'Re-enable';
     for (const h of hosts) {
       const row = document.createElement('div');
       row.className = 'mrow';
@@ -145,11 +145,11 @@
       if (chrome.runtime.lastError || !res) {
         document.body.classList.add('nocs');
         $('siteRow').classList.add('row-off');
-        $('statusWord').textContent = msg('setupNeeded') || 'Kurulum gerekli';
+        $('statusWord').textContent = msg('setupNeeded') || 'Setup required';
         return;
       }
       host = res.host || '';
-      $('hostLabel').textContent = host || (msg('thisSite') || 'Bu site');
+      $('hostLabel').textContent = host || (msg('thisSite') || 'This site');
       $('countNum').textContent = String(res.removed || 0);
       document.body.classList.toggle('nocs', false);
       chrome.storage.local.get(['aab_state'], (r) => paint(r.aab_state || {}));

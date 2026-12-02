@@ -1,15 +1,16 @@
-/* AAB Shield — MAIN world (sayfanın kendi bağlamında çalışır)
-   Ne yapar:
-   - Reklam/tespit URL'lerine giden fetch() ve XMLHttpRequest isteklerini sahte
-     başarılı yanıtlarla karşılar (DNS tabanlı engelleyicide bile tespit "başarılı" görünür).
-   - Yaygın tespit global değişkenlerini (canRunAds vb.) sabitler.
-   - window.open ile açılan reklam pencerelerini/pop-under'ları bloklar.
+/* Vavix Block — MAIN world (runs in the page's own context)
+   What it does:
+   - Serves fake successful responses for fetch()/XMLHttpRequest calls going to
+     ad/detection URLs (detection "succeeds" even under a DNS-based blocker).
+   - Locks common detection globals (canRunAds etc.) to "ads allowed" values.
+   - Blocks ad windows/pop-unders opened via window.open, plus programmatic
+     clicks on ad anchors (a.click()).
 
-   Bot tespiti uyumluluğu: TÜM yamalar Proxy ile sarılır — `fetch.name`,
-   `fetch.toString()` ("function fetch() { [native code] }") ve Function.prototype
-   kontrolleri bozulmaz; böylece Cloudflare/DataDome/PerimeterX tarzı bütünlük
-   kontrolleri kullanıcıyı bot sanmaz. Instance üstüne property yazılmaz
-   (WeakMap kullanılır), global bayraklar Symbol anahtarlıdır. */
+   Bot-detection compatibility: EVERY patch is wrapped in a Proxy — `fetch.name`,
+   `fetch.toString()` ("function fetch() { [native code] }") and Function.prototype
+   checks stay intact, so Cloudflare/DataDome/PerimeterX-style integrity checks
+   don't flag the user as a bot. Nothing is written onto instances
+   (WeakMap is used), global flags are Symbol-keyed. */
 (() => {
   'use strict';
   const AAB_FLAG = Symbol('aabMain');
