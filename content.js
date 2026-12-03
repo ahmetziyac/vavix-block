@@ -589,6 +589,9 @@
   // (auxclick: orta tuş "yeni sekmede aç" da kapsanır)
   const clickGuard = (ev) => {
     if (!enabled) return;
+    // Gmail / Google Accounts: doğrulama, giriş ve güvenlik tıklamaları
+    // ASLA engellenmez — reklam analizi bu uygulamalarda hiç çalışmaz
+    try { if (GOOGLE_APP_RX.test(location.hostname)) return; } catch (e) {}
     const t = ev.target;
     if (!t || !t.closest) return;
     const a = t.closest('a[href]');
@@ -628,7 +631,12 @@
   // YouTube'da verisi budanmış reklam kabukları boş SİYAH kutu olarak render
   // olabilir: ad slot içeren ya da tamamen boş görünen akış öğelerini kapat.
   // (Yer tutucular thumbnail elementiyle gelir — element yokluğu boşluk işaretidir.)
+  // Kısıtlı: scroll/spa mutasyon selinde her 500ms'de bir koşmasın (CPU karıncalanması)
+  let lastShellSweep = 0;
   function ytShellSweep() {
+    const now = Date.now();
+    if (now - lastShellSweep < 1500) return;
+    lastShellSweep = now;
     document.querySelectorAll('ytd-rich-item-renderer').forEach((item) => {
       if (item.hasAttribute('data-aab-yt') || !item.isConnected) return;
       if (item.querySelector('ytd-ad-slot-renderer, ytd-promoted-sparkles-web-renderer, ytd-promoted-video-renderer, ytd-display-ad-renderer, ytd-in-feed-ad-layout-renderer')) {
@@ -907,8 +915,24 @@
     }
   }
 
-  /* ---------- Periyodik taramalar (performans dengeli) ---------- */
-  // YouTube gibi dev DOM'lu sitelerde ağır taramalar (scanOnce/cmpSweep/remover'lar)
+  // Gmail / Google Accounts güvenlik kilidi: hiçbir kod yolu e-posta/doğrulama
+  // içeriğini gizlemesin. Bir kalıntı görünürse anında geri açılır.
+  function googleAppSafetyNet() {
+    let app = false;
+    try { app = GOOGLE_APP_RX.test(location.hostname); } catch (e) {}
+    if (!app || !document.body) return;
+    const hidden = document.querySelectorAll('[data-aab-hidden]');
+    if (!hidden.length) return;
+    for (const el of hidden) {
+      el.removeAttribute('data-aab-hidden');
+      el.style.removeProperty('display');
+      el.style.removeProperty('visibility');
+      el.style.removeProperty('opacity');
+      if (el.style.length === 0) el.removeAttribute('style');
+    }
+  }
+
+  /* ---------- Periyodik taramalar (performans dengeli) ---------- */  // YouTube gibi dev DOM'lu sitelerde ağır taramalar (scanOnce/cmpSweep/remover'lar)
   // sayfayı yavaşlatır — orada yalnız hafif tick çalışır (reklamlar kozmetik CSS ile
   // zaten gizlidir); diğer sitelerde tam tarama yapılır.
   const YT_HOST_RX = /(^|\.)(youtube\.com|youtube-nocookie\.com|youtu\.be)$/i;
@@ -921,6 +945,7 @@
   // linkleri /redirect, ?ref= gibi kalıplar taşıyabilir; removeDirectAds bunları
   // reklam sanıp maili gizliyordu. Bu sitelerde yalnız kozmetik CSS + DNR çalışır.
   const APP_HOST_RX = /(^|\.)(chatgpt\.com|openai\.com|claude\.ai|gemini\.google\.com|notion\.so|docs\.google\.com|mail\.google\.com|accounts\.google\.com|calendar\.google\.com|drive\.google\.com|contacts\.google\.com|meet\.google\.com|photos\.google\.com)/i;
+  const GOOGLE_APP_RX = /(^|\.)(mail\.google\.com|accounts\.google\.com)/i;
   const isLightHost = () => isYouTube() || (() => {
     try { return APP_HOST_RX.test(location.hostname); } catch (e) { return false; }
   })();
@@ -1022,6 +1047,7 @@
     scanTimer = setInterval(() => {
       if (!enabled) return;
       if (document.hidden && !isFullscreen()) return; // arka plan sekmesi CPU harcamasın
+      googleAppSafetyNet(); // Gmail/Accounts: gizlenen hiçbir şey kalmasın
       if (isFullscreen()) { fullscreenVideoGuard(); lightTick(); return; }
       if (isLightHost()) {
         lightTick();
