@@ -306,16 +306,18 @@
         configurable: true
       });
     } catch (e) {}
-    // SPA gezinmelerinde fetch edilen player verileri için JSON.parse Proxy'si
+    // SPA gezinmelerinde fetch edilen player verileri için JSON.parse Proxy'si.
+    // pruneYtDeep yüzeyseldir (birkaç property kontrolü) ve ucuzdur; her parse'ta
+    // çalışır ama nesne player değilse anında döner. Kapı (indexOf) büyük metinlerde
+    // daha pahalı olduğu için kullanılmaz — ölçümle doğrulandı.
     try {
       const origParse = JSON.parse;
       JSON.parse = new Proxy(origParse, {
         apply(target, thisArg, args) {
           const data = Reflect.apply(target, thisArg, args);
-          if (enabled) {
-            try {
-              if (data && typeof data === 'object') pruneYtDeep(data);
-            } catch (e) {}
+          if (enabled && data && typeof data === 'object' &&
+              ('playerResponse' in data || 'adPlacements' in data || 'response' in data || 'adSlots' in data)) {
+            try { pruneYtDeep(data); } catch (e) {}
           }
           return data;
         }

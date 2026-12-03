@@ -916,8 +916,11 @@
     try { return YT_HOST_RX.test(location.hostname); } catch (e) { return false; }
   };
   // Uygulama siteleri: reklamsız ve framework yönetimlidir (React/Vue) — ağır
-  // DOM taramaları gerekmez ve node dokunuşları uygulamayı çökertebebilir.
-  const APP_HOST_RX = /(^|\.)(chatgpt\.com|openai\.com|claude\.ai|gemini\.google\.com|notion\.so|docs\.google\.com)/i;
+  // DOM taramaları gerekmez ve node dokunuşları uygulamayı çökertebilir.
+  // Google uygulamaları (Gmail/Drive/Calendar/Accounts) DAHİL: doğrulama e-postası
+  // linkleri /redirect, ?ref= gibi kalıplar taşıyabilir; removeDirectAds bunları
+  // reklam sanıp maili gizliyordu. Bu sitelerde yalnız kozmetik CSS + DNR çalışır.
+  const APP_HOST_RX = /(^|\.)(chatgpt\.com|openai\.com|claude\.ai|gemini\.google\.com|notion\.so|docs\.google\.com|mail\.google\.com|accounts\.google\.com|calendar\.google\.com|drive\.google\.com|contacts\.google\.com|meet\.google\.com|photos\.google\.com)/i;
   const isLightHost = () => isYouTube() || (() => {
     try { return APP_HOST_RX.test(location.hostname); } catch (e) { return false; }
   })();

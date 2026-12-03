@@ -57,6 +57,11 @@ function buildGeneric(file) {
 
 let ok = true;
 let totalGeneric = 0;
+// Ağır çerez/overlay generic setleri bu uygulama sitelerinde alakasızdır
+// (üçüncü taraf çerez banner'ı yok) — enjekte edilmez, boşuna CSS eşleştirme olmaz.
+// 'google.com' tüm Google alt alan adlarını (mail/drive/calendar/youtube) kapsar.
+const APP_EXCEPT = ['youtube.com', 'youtube-nocookie.com', 'google.com', 'chatgpt.com', 'openai.com', 'claude.ai', 'notion.so'];
+const HEAVY_SETS = new Set(['annoyances_cookies', 'annoyances_overlays']);
 for (const set of SETS) {
   const outId = OUT_IDS[set];
   const genFile = path.join(src, `gen_${set}.js`);
@@ -68,6 +73,11 @@ for (const set of SETS) {
       const g = buildGeneric(genFile);
       entry.generic = g.css;
       entry.genericExceptHosts = g.exceptHosts;
+      if (HEAVY_SETS.has(outId)) {
+        const set2 = new Set(entry.genericExceptHosts);
+        for (const h of APP_EXCEPT) set2.add(h);
+        entry.genericExceptHosts = [...set2];
+      }
       totalGeneric += g.css.length;
     } catch (e) { console.log(`HATA generic ${set}: ${e.message}`); ok = false; }
   }
